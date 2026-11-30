@@ -13,9 +13,9 @@ export const metadata: Metadata = {
   description,
   metadataBase: new URL('https://acessousa.com'),
   icons: {
-    icon: [{ url: asset('/acesso-icon-v2.png'), type: 'image/png', sizes: '512x512' }],
-    shortcut: asset('/acesso-icon-v2.png'),
-    apple: asset('/acesso-icon-v2.png'),
+    icon: [{ url: asset('/acesso-icon-v3.png'), type: 'image/png', sizes: '512x512' }],
+    shortcut: asset('/acesso-icon-v3.png'),
+    apple: asset('/acesso-apple-v3.png'),
   },
   openGraph: {
     title,
